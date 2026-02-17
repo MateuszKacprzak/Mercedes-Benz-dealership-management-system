@@ -1,0 +1,18 @@
+SELECT VIN AS przed FROM Samochod WHERE VIN='1HGCM82633A004001';
+SELECT Id_jazdy AS id_jazdy, VIN AS przed FROM Jazda_Probna WHERE VIN='1HGCM82633A004001';
+SELECT Id_serwisu AS id_serwisu, VIN AS przed FROM Serwis WHERE VIN='1HGCM82633A004001';
+SELECT Id_transakcji AS id_transakcji, VIN AS przed FROM Transakcja_Samochod WHERE VIN='1HGCM82633A004001';
+
+UPDATE Samochod
+SET VIN='1HGCM82633A004999'
+WHERE VIN='1HGCM82633A004001'
+
+SELECT VIN AS po FROM Samochod WHERE VIN='1HGCM82633A004999';
+SELECT Id_jazdy AS id_jazdy, VIN AS po FROM Jazda_Probna WHERE VIN='1HGCM82633A004999';
+SELECT Id_serwisu AS id_serwisu, VIN AS po FROM Serwis WHERE VIN='1HGCM82633A004999';
+SELECT Id_transakcji AS id_transakcji, VIN AS po FROM Transakcja_Samochod WHERE VIN='1HGCM82633A004999';
+
+SELECT VIN AS po_zmianie FROM Samochod WHERE VIN='1HGCM82633A004001';
+SELECT Id_jazdy AS id_jazdy, VIN AS po_zmianie FROM Jazda_Probna WHERE VIN='1HGCM82633A004001';
+SELECT Id_serwisu AS id_serwisu, VIN AS po_zmianie FROM Serwis WHERE VIN='1HGCM82633A004001';
+SELECT Id_transakcji AS id_transakcji, VIN AS po_zmianie FROM Transakcja_Samochod WHERE VIN='1HGCM82633A004001';
